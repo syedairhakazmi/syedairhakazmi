@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Syeda Irha Azhar Kazmi
+# 👋 Hi, I'm Irha
 
 Final year **BS Artificial Intelligence** undergraduate at **FAST NUCES, Islamabad (2023 to 2027)** building real world AI systems across **Agentic AI, Bilingual NLP, Distributed & Federated Learning, Real Time Computer Vision, and Full Stack Web Applications**.
 
